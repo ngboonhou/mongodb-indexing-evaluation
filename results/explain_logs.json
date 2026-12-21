@@ -1,0 +1,326 @@
+{
+  "100k_C0_Q1": {
+    "nReturned": 57,
+    "totalDocsExamined": 100000,
+    "totalKeysExamined": 0,
+    "stages": "COLLSCAN"
+  },
+  "100k_C0_Q2": {
+    "nReturned": 6973,
+    "totalDocsExamined": 100000,
+    "totalKeysExamined": 0,
+    "stages": "COLLSCAN"
+  },
+  "100k_C0_Q3": {
+    "nReturned": 1595,
+    "totalDocsExamined": 100000,
+    "totalKeysExamined": 0,
+    "stages": "SORT -> COLLSCAN"
+  },
+  "100k_C0_Q4": {
+    "nReturned": 980,
+    "totalDocsExamined": 100000,
+    "totalKeysExamined": 0,
+    "stages": "SORT -> COLLSCAN"
+  },
+  "100k_C0_Q5": {
+    "nReturned": 3,
+    "totalDocsExamined": 100000,
+    "totalKeysExamined": 0,
+    "stages": "SORT -> COLLSCAN"
+  },
+  "100k_C0_Q6": {
+    "nReturned": 91262,
+    "totalDocsExamined": 100000,
+    "totalKeysExamined": 0,
+    "stages": "SORT -> COLLSCAN"
+  },
+  "100k_C1_Q1": {
+    "nReturned": 57,
+    "totalDocsExamined": 57,
+    "totalKeysExamined": 57,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "100k_C1_Q2": {
+    "nReturned": 6973,
+    "totalDocsExamined": 6973,
+    "totalKeysExamined": 6973,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "100k_C1_Q3": {
+    "nReturned": 1595,
+    "totalDocsExamined": 1595,
+    "totalKeysExamined": 1595,
+    "stages": "SORT -> FETCH -> IXSCAN"
+  },
+  "100k_C1_Q4": {
+    "nReturned": 980,
+    "totalDocsExamined": 1810,
+    "totalKeysExamined": 1810,
+    "stages": "SORT -> FETCH -> IXSCAN"
+  },
+  "100k_C1_Q5": {
+    "nReturned": 3,
+    "totalDocsExamined": 57,
+    "totalKeysExamined": 57,
+    "stages": "SORT -> FETCH -> IXSCAN"
+  },
+  "100k_C1_Q6": {
+    "nReturned": 91262,
+    "totalDocsExamined": 100000,
+    "totalKeysExamined": 100000,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "100k_C2_Q1": {
+    "nReturned": 57,
+    "totalDocsExamined": 57,
+    "totalKeysExamined": 57,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "100k_C2_Q2": {
+    "nReturned": 6973,
+    "totalDocsExamined": 100000,
+    "totalKeysExamined": 0,
+    "stages": "COLLSCAN"
+  },
+  "100k_C2_Q3": {
+    "nReturned": 1595,
+    "totalDocsExamined": 1595,
+    "totalKeysExamined": 1595,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "100k_C2_Q4": {
+    "nReturned": 980,
+    "totalDocsExamined": 980,
+    "totalKeysExamined": 1338,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "100k_C2_Q5": {
+    "nReturned": 3,
+    "totalDocsExamined": 3,
+    "totalKeysExamined": 3,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "100k_C2_Q6": {
+    "nReturned": 91262,
+    "totalDocsExamined": 91262,
+    "totalKeysExamined": 91262,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "250k_C0_Q1": {
+    "nReturned": 134,
+    "totalDocsExamined": 250000,
+    "totalKeysExamined": 0,
+    "stages": "COLLSCAN"
+  },
+  "250k_C0_Q2": {
+    "nReturned": 17053,
+    "totalDocsExamined": 250000,
+    "totalKeysExamined": 0,
+    "stages": "COLLSCAN"
+  },
+  "250k_C0_Q3": {
+    "nReturned": 3922,
+    "totalDocsExamined": 250000,
+    "totalKeysExamined": 0,
+    "stages": "SORT -> COLLSCAN"
+  },
+  "250k_C0_Q4": {
+    "nReturned": 2359,
+    "totalDocsExamined": 250000,
+    "totalKeysExamined": 0,
+    "stages": "SORT -> COLLSCAN"
+  },
+  "250k_C0_Q5": {
+    "nReturned": 5,
+    "totalDocsExamined": 250000,
+    "totalKeysExamined": 0,
+    "stages": "SORT -> COLLSCAN"
+  },
+  "250k_C0_Q6": {
+    "nReturned": 228638,
+    "totalDocsExamined": 250000,
+    "totalKeysExamined": 0,
+    "stages": "SORT -> COLLSCAN"
+  },
+  "250k_C1_Q1": {
+    "nReturned": 134,
+    "totalDocsExamined": 134,
+    "totalKeysExamined": 134,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "250k_C1_Q2": {
+    "nReturned": 17053,
+    "totalDocsExamined": 17053,
+    "totalKeysExamined": 17053,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "250k_C1_Q3": {
+    "nReturned": 3922,
+    "totalDocsExamined": 3922,
+    "totalKeysExamined": 3922,
+    "stages": "SORT -> FETCH -> IXSCAN"
+  },
+  "250k_C1_Q4": {
+    "nReturned": 2359,
+    "totalDocsExamined": 4409,
+    "totalKeysExamined": 4409,
+    "stages": "SORT -> FETCH -> IXSCAN"
+  },
+  "250k_C1_Q5": {
+    "nReturned": 5,
+    "totalDocsExamined": 134,
+    "totalKeysExamined": 134,
+    "stages": "SORT -> FETCH -> IXSCAN"
+  },
+  "250k_C1_Q6": {
+    "nReturned": 228638,
+    "totalDocsExamined": 250000,
+    "totalKeysExamined": 250000,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "250k_C2_Q1": {
+    "nReturned": 134,
+    "totalDocsExamined": 134,
+    "totalKeysExamined": 134,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "250k_C2_Q2": {
+    "nReturned": 17053,
+    "totalDocsExamined": 250000,
+    "totalKeysExamined": 0,
+    "stages": "COLLSCAN"
+  },
+  "250k_C2_Q3": {
+    "nReturned": 3922,
+    "totalDocsExamined": 3922,
+    "totalKeysExamined": 3922,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "250k_C2_Q4": {
+    "nReturned": 2359,
+    "totalDocsExamined": 2359,
+    "totalKeysExamined": 2841,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "250k_C2_Q5": {
+    "nReturned": 5,
+    "totalDocsExamined": 5,
+    "totalKeysExamined": 5,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "250k_C2_Q6": {
+    "nReturned": 228638,
+    "totalDocsExamined": 228638,
+    "totalKeysExamined": 228638,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "full_C0_Q1": {
+    "nReturned": 312,
+    "totalDocsExamined": 541909,
+    "totalKeysExamined": 0,
+    "stages": "COLLSCAN"
+  },
+  "full_C0_Q2": {
+    "nReturned": 36874,
+    "totalDocsExamined": 541909,
+    "totalKeysExamined": 0,
+    "stages": "COLLSCAN"
+  },
+  "full_C0_Q3": {
+    "nReturned": 8557,
+    "totalDocsExamined": 541909,
+    "totalKeysExamined": 0,
+    "stages": "SORT -> COLLSCAN"
+  },
+  "full_C0_Q4": {
+    "nReturned": 5157,
+    "totalDocsExamined": 541909,
+    "totalKeysExamined": 0,
+    "stages": "SORT -> COLLSCAN"
+  },
+  "full_C0_Q5": {
+    "nReturned": 15,
+    "totalDocsExamined": 541909,
+    "totalKeysExamined": 0,
+    "stages": "SORT -> COLLSCAN"
+  },
+  "full_C0_Q6": {
+    "nReturned": 495478,
+    "totalDocsExamined": 541909,
+    "totalKeysExamined": 0,
+    "stages": "SORT -> COLLSCAN"
+  },
+  "full_C1_Q1": {
+    "nReturned": 312,
+    "totalDocsExamined": 312,
+    "totalKeysExamined": 312,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "full_C1_Q2": {
+    "nReturned": 36874,
+    "totalDocsExamined": 36874,
+    "totalKeysExamined": 36874,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "full_C1_Q3": {
+    "nReturned": 8557,
+    "totalDocsExamined": 541909,
+    "totalKeysExamined": 541909,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "full_C1_Q4": {
+    "nReturned": 5157,
+    "totalDocsExamined": 9495,
+    "totalKeysExamined": 9495,
+    "stages": "SORT -> FETCH -> IXSCAN"
+  },
+  "full_C1_Q5": {
+    "nReturned": 15,
+    "totalDocsExamined": 312,
+    "totalKeysExamined": 312,
+    "stages": "SORT -> FETCH -> IXSCAN"
+  },
+  "full_C1_Q6": {
+    "nReturned": 495478,
+    "totalDocsExamined": 541909,
+    "totalKeysExamined": 541909,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "full_C2_Q1": {
+    "nReturned": 312,
+    "totalDocsExamined": 312,
+    "totalKeysExamined": 312,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "full_C2_Q2": {
+    "nReturned": 36874,
+    "totalDocsExamined": 541909,
+    "totalKeysExamined": 0,
+    "stages": "COLLSCAN"
+  },
+  "full_C2_Q3": {
+    "nReturned": 8557,
+    "totalDocsExamined": 8557,
+    "totalKeysExamined": 8557,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "full_C2_Q4": {
+    "nReturned": 5157,
+    "totalDocsExamined": 5157,
+    "totalKeysExamined": 5736,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "full_C2_Q5": {
+    "nReturned": 15,
+    "totalDocsExamined": 15,
+    "totalKeysExamined": 15,
+    "stages": "FETCH -> IXSCAN"
+  },
+  "full_C2_Q6": {
+    "nReturned": 495478,
+    "totalDocsExamined": 495478,
+    "totalKeysExamined": 495478,
+    "stages": "FETCH -> IXSCAN"
+  }
+}

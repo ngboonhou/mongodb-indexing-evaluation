@@ -14,7 +14,7 @@ This repository contains the source code, datasets, benchmark scripts, statistic
 * **Hardware / OS:** Windows 11, Intel Core i5-12450H, 24 GB DDR4 RAM, 1 TB NVMe SSD
 
 ## Repository Structure
-```text
+```
 mongodb-indexing-evaluation/
 ├── README.md
 ├── requirements.txt
@@ -39,6 +39,7 @@ mongodb-indexing-evaluation/
     ├── 02c_benchmark_full.png
     └── 03_compass_collections_stats.png
 
+```
 
 Setup & Execution Instructions
 Prerequisites

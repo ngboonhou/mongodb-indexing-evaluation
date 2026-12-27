@@ -1,19 +1,15 @@
-# A Comparative Evaluation of Indexing Techniques for Query Performance in MongoDB
-
-This repository contains the source code, datasets, benchmark scripts, statistical analysis, generated figures, and execution screenshots for our **SEG2102 Database Management Systems** final assignment.
-
-## Research Objectives
-1. **O1:** Investigate the impact of indexing on MongoDB query performance.
-2. **O2:** Compare single-field (`C1`) and ESR-ordered compound indexing (`C2`).
-3. **O3:** Evaluate query execution time and database resource efficiency under different index configurations.
-
-## Experimental Environment
-* **Database:** MongoDB Community Server 9.0.9 (Standalone, single-node)
-* **Driver & Language:** Python 3.11+ with PyMongo `4.20.3`
-* **Libraries:** `pandas`, `openpyxl`, `matplotlib`, `scipy`
-* **Hardware / OS:** Windows 11, Intel Core i5-12450H, 24 GB DDR4 RAM, 1 TB NVMe SSD
-
-## Repository Structure
+A Comparative Evaluation of Indexing Techniques for Query Performance in MongoDB
+This repository contains the source code, datasets, benchmark scripts, statistical analysis, generated figures, and execution screenshots for our SEG2102 Database Management Systems final assignment.
+Research Objectives
+O1: Investigate the impact of indexing on MongoDB query performance.
+O2: Compare single-field (`C1`) and ESR-ordered compound indexing (`C2`).
+O3: Evaluate query execution time and database resource efficiency under different index configurations.
+Experimental Environment
+Database: MongoDB Community Server 9.0.9 (Standalone, single-node)
+Driver & Language: Python 3.12+ with PyMongo `4.20.3`
+Libraries: `pandas`, `openpyxl`, `matplotlib`, `scipy`
+Hardware / OS: Windows 11, Intel Core i5-12450H, 24 GB DDR4 RAM, 1 TB NVMe SSD
+Repository Structure
 ```
 mongodb-indexing-evaluation/
 ├── README.md
@@ -40,63 +36,62 @@ mongodb-indexing-evaluation/
     └── 03_compass_collections_stats.png
 
 ```
-
-Setup & Execution Instructions
+Setup and Execution
 Prerequisites
-
-    MongoDB Community Server 9.0.9 (running locally on mongodb://localhost:27017/)
-
-    Python 3.11+
-
-    Git
-
-Step 1: Clone the Repository
-
-git clone https://github.com/YOUR_USERNAME/mongodb-indexing-evaluation.git
+MongoDB Community Server 9.0.9, running locally on `mongodb://localhost:27017/`
+Python 3.12+
+Git
+Step 1: Clone the repository
+```bash
+git clone https://github.com/ngboonhou/mongodb-indexing-evaluation.git
 cd mongodb-indexing-evaluation
-
-Step 2: Set Up the Python Environment
-
+```
+Step 2: Set up the Python environment
+```bash
 python -m venv .venv
 
-# Windows:
+# Windows
 .venv\Scripts\activate
 
-# macOS / Linux:
+# macOS / Linux
 source .venv/bin/activate
 
 pip install -r requirements.txt
-
-Step 3: Verify MongoDB Is Running
-
-Make sure your local MongoDB server (mongod) is active on port 27017. On Windows, open Services (services.msc) and confirm MongoDB Server is Running.
-Step 4: Run the Scripts in Sequence
-
+```
+Step 3: Check that MongoDB is running
+Make sure `mongod` is active on port 27017. On Windows, open `services.msc` and confirm that MongoDB Server is running.
+Step 4: Run the scripts in order
+Run these from the repository root.
+```bash
 python scripts/01_seed_data.py
 python scripts/02_run_benchmarks.py
 python scripts/03_plot_results.py
-
+```
+Note: the first script drops and recreates the three `retail_*` collections in `online_retail_db`. The other two overwrite the files in `results/` and `charts/`.
 Expected Outputs
-
-    results/benchmark_results.csv — Summary metrics (median_ms, mean_ms, std_ms, p95_ms, index_size_mb, build_time_s, insert_time_s, improvement_pct)
-
-    results/explain_logs.json — Raw MongoDB executionStats plans and document/key counts
-
-    results/mann_whitney_u.csv — Statistical significance results comparing C1 and C2 (alpha = 0.05)
-
-    charts/ — fig1_execution_time_full.png, fig2_scalability_q4.png, fig3_resource_overhead.png
-
-Execution Evidence (Screenshots)
-1. Data Seeding (01_seed_data.py)
-2. Benchmark Execution (02_run_benchmarks.py)
-
-100k Dataset:
-
-250k Dataset:
-
-Full Dataset (541,909 records):
-3. MongoDB Compass Collection & Index Stats
-Generated Results & Charts
-Median Query Execution Time (Full Dataset)
-Scalability Across Dataset Sizes (Q4: Equality + Sort + Range)
-Resource Overhead (Full Dataset: Index Size, Build Time, Insert Time)
+Path	Contents
+`results/benchmark_results.csv`	Median, mean, standard deviation and P95 times, examination counts, plan stages, index size, build time, insert time and improvement over C0
+`results/explain_logs.json`	Returned, documents examined, keys examined and plan stages for each run
+`results/mann_whitney_u.csv`	Mann-Whitney U test of C1 against C2 (α = 0.05)
+`charts/`	Three figures, shown below
+Execution Evidence
+1. Data seeding
+![Data seeding](screenshots/01_seed_data.png)
+2. Benchmark execution
+100k dataset
+![Benchmark, 100k](screenshots/02a_benchmark_100k.png)
+250k dataset
+![Benchmark, 250k](screenshots/02b_benchmark_250k.png)
+Full dataset (541,909 records)
+![Benchmark, full](screenshots/02c_benchmark_full.png)
+3. MongoDB Compass collection and index statistics
+![Compass statistics](screenshots/03_compass_collections_stats.png)
+Results and Charts
+Median query execution time (full dataset)
+![Execution time](charts/fig1_execution_time_full.png)
+Scalability across dataset sizes (Q4: equality, sort and range)
+![Scalability](charts/fig2_scalability_q4.png)
+Resource overhead (full dataset)
+![Resource overhead](charts/fig3_resource_overhead.png)
+Dataset
+Chen, D. Online Retail. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33 (CC BY 4.0)

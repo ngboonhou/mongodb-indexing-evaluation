@@ -21,6 +21,7 @@ This repository contains the source code, datasets, benchmark scripts, statistic
 mongodb-indexing-evaluation/
 ├── README.md
 ├── requirements.txt
+├── mongodb_indexing_evaluation.ipynb
 ├── data/
 │   └── Online Retail.xlsx          # UCI Online Retail dataset (541,909 records)
 ├── scripts/
